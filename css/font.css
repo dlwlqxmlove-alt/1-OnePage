@@ -1,0 +1,24 @@
+/* web font */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+
+
+body{
+  font-family: "Montserrat", sans-serif; 
+}
+
+/* 
+  font-family: "Bodoni Moda", serif;
+font-family: "Montserrat", sans-serif; 
+font-family: "Raleway", sans-serif;
+*/
+
+/* icon font */
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+@import url('[https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css)');
+
+/* 
+font-family: fontawesome;
+font-family: 'Material Symbols Outlined'; 
+*/

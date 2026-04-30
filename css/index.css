@@ -1,0 +1,498 @@
+@import url(reset.css);
+@import url(font.css);
+
+*{box-sizing: border-box;}
+html{scroll-behavior: smooth;}
+body{
+  width: 1300px;
+  height: 100vh;
+  /* border: 1px solid #000; */
+  margin: auto;
+  background-color: #F5F2ED;
+}
+
+
+/* top button___________________________ */
+  .top{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+    padding: 10px;
+    color: #333;
+    background-color: #fff;
+    border-radius: 100px;
+    z-index: 1000 ;
+
+  }
+
+/* header___________________________ */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;        
+  background-color: #fff; 
+  box-shadow: rgba(50, 50, 93, 0.1) 0px 6px 12px -2px, rgba(0, 0, 0, 0.1) 0px 3px 7px -3px;
+  z-index: 9999;     
+  border-bottom: 1px solid #f2f2f2;  
+}
+#header-inner .head{
+  max-width: 1300px;
+  margin:0 auto;
+  height:100px ;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #222;
+  
+  /* border: 1px solid red; */
+}
+#wrap{padding-top: 100px;}
+.logo{
+  font-family: "Bodoni Moda", serif;
+  font-size: 50px;
+}
+
+.gnb a{
+  position: relative;
+  display: inline-block;
+  text-transform: uppercase;
+  padding: 5px 16px;
+  font-size: 15px;
+  font-weight: 400;
+  text-decoration: none;
+  color: #222;
+}
+.gnb a.btn:before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 10px; 
+  width: 0;            
+  height: 2px;
+  background-color: #A67B5B;
+  transition: width 0.35s ease;
+}
+.gnb .btn:hover:before{width: calc(100% - 20px);}
+
+/* section u1___________________________ */
+.section-inner{margin-top: 50px;}
+.section-inner #u1{
+  position: relative;
+  width: 100%;
+  height: 800px;
+  background: url(../image/main1.jpg) no-repeat center/cover;
+  transition: 0.5s ease;
+}
+
+.section-inner #u1:hover{
+  background-image: url(../image/main2.jpg);}
+
+/* section u2___________________________ */
+#u2{
+  /* border: 1px solid #000; */
+  width: 1300px;
+  color: #222;
+  font-weight: 300;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+section h2{
+  /* border: 1px solid #000; */
+  font-size: 45px;
+  text-align: center;
+  font-weight: 500;
+  margin-top: 100px;
+  padding: 50px 0;
+  color: #4A4A4A;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+section .items{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+section .item{
+  position: relative;
+  width: 300px;
+  height: 460px;
+  overflow: hidden;
+  /* border: 1px solid #000; */
+}
+.item img{
+  position: absolute;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  gap: 10px;
+  object-fit: cover;
+  object-position: center;
+  transition: 0.5s;
+}
+section .content{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+}
+.content h3{
+  font-family: "Bodoni Moda", serif;
+  font-size: 20px;
+  gap: 10px;
+}
+.content p{
+  font-weight: 400;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+.content a{
+  font-size:16px;
+  padding: 5px 10px;
+  margin-top: 30px;
+  background-color: #fff;
+  color: #4A4A4A;
+  border-radius: 10px;
+  cursor: pointer;
+}
+section .item:hover .content{opacity: 1;}
+
+section .item a:hover{
+  background-color: #8D6E63;
+  color: #fff;
+}
+
+/* section u3___________________________ */
+#u3{
+  clip-path: polygon(0 10%, 50% 0, 100% 10%, 100% 100%, 0% 100%);
+  background-color: #EFEBE0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 0;
+  margin-top: 150px;
+}
+#u3 .bags{
+  width: 100%;
+  height: 100%;
+  padding: 100px 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* background-color: #8C7B6C; */
+  gap: 150px 130px;
+  transition: 0.35s;
+}
+#u3 .bag{
+  position: relative;
+  width: 310px;
+  height: 400px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  border-radius: 500px 500px 0 0;
+  border: 3px solid #8E8279;
+  opacity: 0.8;
+}
+#u3 .bag img{
+  width: 250px;
+  height: 350px;
+}
+#u3 .bag:after{
+  content: attr(data-text-1);
+  position: absolute;
+  font-size: 24px;
+  font-weight: 500;
+  bottom: -50px;
+  color: #3d2b1f;
+  opacity: 1;
+  transition: 0.3s;
+}
+#u3 .bag:before{
+  content: attr(data-text-2);
+  position: absolute;
+  font-size: 24px;
+  font-weight: 500;
+  bottom: -50px;
+  color: #2D3436;
+  opacity: 0;
+  transition: 0.3s;
+}
+#u3 .text {
+  position: relative;
+  /* border: 1px solid #000; */
+  width: 100%;
+}
+#u3 .text a{
+  position: absolute;
+  text-transform: uppercase;
+  bottom: -20px;
+  right: 0;
+  padding: 5px 10px;
+  margin-right: 70px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #777;
+  background-color: #fff;
+}
+#u3 .bag:hover:after{opacity: 0;}
+
+#u3 .bag:hover:before{
+  opacity: 1;
+  transition-delay: 0.3s;
+}
+#u3 .bag:hover{transform: translateY(-15px);}
+#u3 .text a:hover{
+  color: #8D6E63;
+  transform: translateY(-30%);
+}
+
+/* middle image___________________________ */
+.middle{
+  position: relative;
+  margin-top: 100px;
+}
+.middle img{width: 100%;}
+.middle .text{
+  position: absolute;
+  bottom: 20px;
+  left: 80px;
+  line-height: 70px;
+}
+.middle h3{
+  font-family: "Bodoni Moda", serif;
+  font-weight: 500;
+  font-size: 50px;
+  color: #3E3C3A;
+}
+.middle a{
+  padding: 7px 10px;
+  background-color: #8E8279;
+  color: #fff;
+  transition: 0.3s;
+}
+.middle a:hover{
+  /* background-color:#fff;
+  border: 1px solid #8E8279;
+  color: #8E8279; */
+  background-color: #3d2b1f;
+  color: #fff;
+  border-color: #3d2b1f;
+}
+
+/* section u4___________________________ */
+#u4{
+  position: relative;
+  top: 0;
+  left: 0;
+  /* border: 1px solid #000; */
+  width: 100%;
+  height: 1200px;
+  padding: 50px 0;
+  margin-top: 50px;
+}
+#u4 h3{
+  /* border: 1px solid #000; */
+  width: 100%;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 400;
+  color: #555;
+  margin-bottom: 100px;
+}
+#u4 .countries{
+  /* border: 1px solid #000; */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 90px;
+  /* border: 1px solid #000; */
+}
+#u4 .country{
+  position: relative;
+  width: 250px;
+  height: 350px;
+  overflow: hidden;
+  background-color: #fff;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+#u4 .image-box{
+  display: flex;
+  justify-content: center;
+  align-items: start;
+}
+#u4 .image-box img{
+  position: absolute;
+  top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 250px;
+  margin-top: 10px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.country p{
+  position: absolute;
+  text-transform: uppercase;
+  bottom: 30px ;
+  color: #222;
+  font-weight: 600;
+}
+.country span{
+  position: absolute;
+  bottom: 15px;
+  font-size: 14px ;
+  text-align: center;
+  color: #555;
+  opacity: 0;
+}
+.country:hover{
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  
+  
+  transform: translateY(-5px);
+}
+.country:hover p{opacity: 0;}
+.country:hover span{opacity: 1;}
+
+/* section u5___________________________ */
+#u5{
+  position: relative;
+  top: 0;
+  left: 0;
+  /* border: 1px solid #000; */
+  width: 100%;
+  height: 850px;
+  margin-top: 250px;
+}
+#u5 h3{
+  font-weight: 500;
+  font-size: 30px;
+  text-transform: capitalize;
+  text-align: center;
+  color: #555 ;
+  margin-bottom: 40px;
+}
+#u5 .bg{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-image: url(../image/BANNER.webp);
+  /* border: 1px solid #000; */
+  width: 100%;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#u5 .login{
+  position: absolute;
+  border-radius: 23px;
+  background: #F9F7F5;
+  box-shadow:  5px 5px 3px #cccccc, -5px -5px 3px #f5f5f5;
+  width: 700px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 50px;
+}
+.login input{cursor: pointer;}
+.login input:not([type=submit]){
+  width: 90%;
+  height: 40px;
+  margin: 5px 20px;
+  padding: 20px;
+  outline: none;
+  border: none;
+  transition: 0.35s;
+}
+.login input[type="submit"]{
+  width: 90%;
+  height: 50px;
+  margin-top: 25px;
+  background-color: #A69076;
+  color: #fff;
+  outline: none;
+  border: none;
+}
+.login input:not([type=submit]):hover{box-shadow: 0 0 5px #A67B5B;}
+.login input[type=submit]:hover{
+  background-color: #fff;
+  border: 1px solid #8E8279;
+  color: #8E8279;
+}
+
+.create-account{
+  position: absolute;
+  font-size: 14px;
+  bottom: 20px;
+  margin-top: 25px;
+  text-align: center;
+  color: #5D534A;
+  line-height: 25px;
+}
+.create-account a{
+  text-transform: capitalize;
+  text-decoration: underline;
+}
+.create-account a:hover{color: #333;}
+
+/* footer___________________________ */
+footer {
+  padding: 60px 20px;
+  border-top: 1px solid #f0f0f0;
+  color: #555;
+  text-align: center; 
+}
+.footer{
+  display: flex; 
+  justify-content: center; 
+  gap: 30px; 
+  margin-top: 20px;
+
+  padding: 40px 0;
+  flex-wrap: wrap;     
+  border-top: 1px solid #999;
+}
+footer a{
+  text-decoration: none;
+  font-size: 14px;
+  transition:0.3s;
+}
+footer a:hover {
+  color: #A67B5B;
+  transform: scale(1.2);
+}
+address{
+  border-top: 1px solid #999;
+  margin-top: 20px;
+  padding: 20px 0;
+}
